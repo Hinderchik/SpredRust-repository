@@ -1,0 +1,45 @@
+{
+  "id": "tecno-bg6",
+  "name": "Tecno BG6 (Spark 8C)",
+  "brand": "Tecno",
+  "soc": "T606",
+  "hwcode": "0x1208",
+  "brom": "exploit_needed",
+  "fdl": {
+    "fdl1": "fdl1-dl.bin",
+    "fdl2": "fdl2-dl.bin",
+    "fdl1_addr": "0x65000800",
+    "fdl2_addr": "0x9efffe00",
+    "exec_addr": "0x65015f08",
+    "custom_exec": "custom_exec_no_verify_65015f08.bin"
+  },
+  "instructions": [
+    "Полностью выключите телефон (не fastboot и не recovery).",
+    "Зажмите Vol+ и Vol− и подключите USB-кабель к ПК.",
+    "Для T606/T612 в BROM нужен обход проверки подписи: spd_dump отправит custom_exec_no_verify_65015f08.bin (CVE-2022-38694).",
+    "Убедитесь, что устройство видно в lsusb с VID 1782, затем нажмите «Бэкап NVRAM» или «Прошить»."
+  ],
+  "notes": [
+    "FDL (fdl1-dl.bin, fdl2-dl.bin) и custom_exec_no_verify_65015f08.bin ищутся в ~/.local/share/spredrust/fdl/, ~/tecno_bg6_unlock_pack/ и текущем каталоге.",
+    "Адреса FDL 0x65000800 / 0x9efffe00 проверены на UMS9230; уточняйте по версии загрузчика вашего ПО.",
+    "Перед первой прошивкой обязательно сделайте бэкап nvitem и prodnv."
+  ],
+  "backup_partitions": [
+    "persist",
+    "misc",
+    "miscdata",
+    "l_fixnv1",
+    "l_fixnv2",
+    "l_runtimenv1",
+    "l_runtimenv2",
+    "l_modem",
+    "l_deltanv"
+  ],
+  "flash_partitions": [
+    "boot",
+    "vendor_boot",
+    "recovery",
+    "vbmeta"
+  ],
+  "source_url": "https://github.com/Hinderchik/SpredRust-repository"
+}

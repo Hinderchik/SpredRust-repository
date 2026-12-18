@@ -1,0 +1,41 @@
+{
+  "id": "samsung-a03",
+  "name": "Samsung Galaxy A03 (SM-A035F)",
+  "brand": "Samsung",
+  "soc": "T606",
+  "brom": "test_point",
+  "fdl": {
+    "fdl1": "fdl1-sign.bin",
+    "fdl2": "fdl2-sign.bin",
+    "fdl1_addr": "0x65000800",
+    "fdl2_addr": "0x9efffe00"
+  },
+  "instructions": [
+    "Выключите телефон полностью.",
+    "Попробуйте зажать Vol+ и Vol− и подключить USB — устройство должно появиться как VID 1782.",
+    "Если BROM не появляется, может потребоваться тестпоинт на плате (уточните для вашей ревизии)."
+  ],
+  "notes": [
+    "Используйте подписанные FDL: fdl1-sign.bin и fdl2-sign.bin.",
+    "Адреса 0x65000800 / 0x9efffe00 проверены на UMS9230; сверяйте с версией загрузчика.",
+    "После прошивки может потребоваться сброс данных (wipe)."
+  ],
+  "backup_partitions": [
+    "persist",
+    "misc",
+    "miscdata",
+    "proinfo",
+    "nvdata",
+    "l_fixnv1",
+    "l_fixnv2",
+    "l_runtimenv1",
+    "l_runtimenv2"
+  ],
+  "flash_partitions": [
+    "boot",
+    "vendor_boot",
+    "recovery",
+    "vbmeta"
+  ],
+  "source_url": "https://github.com/Hinderchik/SpredRust-repository"
+}

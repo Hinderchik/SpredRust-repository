@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "updated": "2026-12-18",
+  "models": [
+    {
+      "id": "tecno-bg6",
+      "name": "Tecno BG6 (Spark 8C)",
+      "file": "models/tecno-bg6.json"
+    },
+    {
+      "id": "samsung-a03",
+      "name": "Samsung Galaxy A03 (SM-A035F)",
+      "file": "models/samsung-a03.json"
+    },
+    {
+      "id": "nokia-g21",
+      "name": "Nokia G21 (TA-1418)",
+      "file": "models/nokia-g21.json"
+    }
+  ]
+}
