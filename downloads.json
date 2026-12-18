@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "updated": "2026-12-18",
+  "spd_dump": {
+    "linux-x86_64": {
+      "path": "bin/linux-x86_64/spd_dump",
+      "sha256": "f6af191e06128759d91b21bd19c9fa166f3b75ea58e51898963b8eb164157c99"
+    }
+  },
+  "fdl": {
+    "fdl1-dl.bin": {
+      "path": "fdl/fdl1-dl.bin",
+      "sha256": "6d67eb3c5f180a1f39f518c5ca4b66409db682c01db1e1bb11c7b3077fb433dd"
+    },
+    "fdl2-dl.bin": {
+      "path": "fdl/fdl2-dl.bin",
+      "sha256": "3fab3e9c7b364db80b6de3cddbe6d9c77ec324fb4731c6e73ce0a51e9ea7a57d"
+    },
+    "fdl1-sign.bin": {
+      "path": "fdl/fdl1-sign.bin",
+      "sha256": "64a6d852dc810fb90f0972f251216f253f50df1665bfd0dd18e58db1e08709d1"
+    },
+    "fdl2-sign.bin": {
+      "path": "fdl/fdl2-sign.bin",
+      "sha256": "3e95445c260c3ec9d2b981bcbd89f941a1291906413522da37ca40dd5e2ee7d1"
+    },
+    "custom_exec_no_verify_65015f08.bin": {
+      "path": "fdl/custom_exec_no_verify_65015f08.bin",
+      "sha256": "32d8b796ff484c168d7fc63d9ed75d056d0833b55c7d65fbdaf2c548474f3c62"
+    }
+  }
+}
