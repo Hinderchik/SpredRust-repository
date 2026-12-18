@@ -13,6 +13,11 @@
       "file": "models/samsung-a03.json"
     },
     {
+      "id": "realme-note-50",
+      "name": "Realme Note 50 (RMX3834)",
+      "file": "models/realme-note-50.json"
+    },
+    {
       "id": "nokia-g21",
       "name": "Nokia G21 (TA-1418)",
       "file": "models/nokia-g21.json"

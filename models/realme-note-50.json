@@ -1,0 +1,55 @@
+{
+  "id": "realme-note-50",
+  "name": "Realme Note 50 (RMX3834)",
+  "brand": "Realme",
+  "soc": "T612",
+  "brom": "guaranteed",
+  "fdl": {
+    "fdl1": "fdl1-sign.bin",
+    "fdl2": "fdl2-sign.bin",
+    "fdl1_addr": "0x65000800",
+    "fdl2_addr": "0x9efffe00"
+  },
+  "instructions": [
+    "Полностью выключите телефон.",
+    "Зажмите Vol+ и Vol− и подключите USB-кабель к ПК — устройство появится как Unisoc (VID 1782).",
+    "Используются подписанные FDL fdl1-sign.bin и fdl2-sign.bin (без обхода подписи и exec_addr).",
+    "Перед прошивкой сделайте бэкап NVRAM, затем выбирайте образы разделов и прошивайте."
+  ],
+  "notes": [
+    "FDL (fdl1-sign.bin, fdl2-sign.bin) ищутся в ~/.local/share/spredrust/fdl/, ~/fdl/ и домашнем каталоге.",
+    "Адреса FDL 0x65000800 / 0x9efffe00 проверены на Realme Note 50 (RMX3834, UMS9230/T612).",
+    "Прошивка vendor_boot/boot проверена на RMX3834; перед прошивкой обязательно сохраните nvitem, prodnv и l_*nv разделы."
+  ],
+  "backup_partitions": [
+    "miscdata",
+    "misc",
+    "persist",
+    "calinv",
+    "ocdt_a",
+    "ocdt_b",
+    "l_fixnv1_a",
+    "l_fixnv2_a",
+    "l_fixnv1_b",
+    "l_fixnv2_b",
+    "l_runtimenv1",
+    "l_runtimenv2",
+    "l_modem_a",
+    "l_modem_b",
+    "l_deltanv_a",
+    "l_deltanv_b"
+  ],
+  "flash_partitions": [
+    "boot_a",
+    "boot_b",
+    "vendor_boot_a",
+    "vendor_boot_b",
+    "init_boot_a",
+    "init_boot_b",
+    "dtbo_a",
+    "dtbo_b",
+    "vbmeta_a",
+    "vbmeta_b"
+  ],
+  "source_url": "https://github.com/Hinderchik/SpredRust-repository"
+}
